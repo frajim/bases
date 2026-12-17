@@ -1,0 +1,2 @@
+CONNECT system;
+DROP USER p8 CASCADE;
